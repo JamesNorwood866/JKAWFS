@@ -1,0 +1,506 @@
+#root {
+    background-color: #ffffff;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    font-family: "Asimovian", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    /* margin: 0 7.5% 0 7.5%; */
+    display: block;
+    margin: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #ffffff;
+    position: sticky;
+    top: 0;
+    height: 17.5vh;
+    font-size: 1rem;
+}
+
+.header>.headerLogo {
+    height: 100%;
+    /* width: 50%; */
+    /* max-height: 300px; */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    /* align-items: center;
+    justify-content: center; */
+}
+
+.header>.headerLogo>img {
+    /* width: 100%; */
+    height: 100%;
+}
+
+.header>.headerImg {
+    height: 50%;
+    width: 30%;
+    max-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12.5%;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+.header>.headerImg>img {
+    width: 100%;
+    /* height: 100%; */
+}
+
+.header>.headerImg {
+    height: 50%;
+    width: 30%;
+    max-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12.5%;
+    padding-bottom: 0;
+    padding-top: 0;
+}
+
+.header>.headerImg>a>img {
+    width: 100%;
+    /* height: 100%; */
+}
+
+.header>.logo {
+    /* width: auto; */
+    height: 100%;
+}
+
+.header>h1 {
+    justify-content: center;
+}
+
+.main {
+    width: 100%;
+    background-color: white;
+}
+
+.navigation {
+    width: 100%;
+    height: 6vh;
+    font-size: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 17.5vh;
+    background-color: #ffffff;
+    box-shadow: 0 4px 2px -2px rgb(92, 92, 92);
+    padding-bottom: 1vh;
+}
+
+.navigation>ul {
+    width: 80%;
+    height: 100%;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    /* margin-bottom: 3vh; */
+    display: flex;
+    /* gap: 1rem; */
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation>ul li {
+    display: block;
+    color: black;
+    background-color: white;
+    /* padding: 14px 16px; */
+    text-decoration: none;
+    width: 20%;
+    align-items: center;
+    display: inline-block;
+    text-align: center;
+    /* border-style: solid; */
+    border-color: black;
+    /* border-width: 0 0.1rem 0 0.1rem; */
+    /* border-radius: 5px; */
+    transition: color .2s ease-in-out;
+
+}
+
+.navigation>ul li:hover {
+    /* background-color: #ee6161; */
+    color: #BC002D;
+    cursor: pointer;
+
+}
+
+li+li {
+    border-left: 2px solid #000000
+}
+
+
+
+.home {
+    padding-top: 0;
+    height: auto;
+    font-size: small;
+}
+
+.content {
+    text-align: left;
+    max-height: fit-content;
+    font-family: "Roboto Slab", serif;
+    font-size: large;
+    height: fit-content;
+    padding: 0 0 5% 0;
+    justify-content: center;
+    /* background-color: #BC002D; */
+}
+
+.content>h3 {
+    display: flex;
+    justify-content: center;
+}
+
+.content>h1 {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 4%;
+}
+
+.content>p {
+    display: flex;
+    /* justify-content: center; */
+    /* text-align: center; */
+    margin-left: 25%;
+    margin-right: 25%;
+    /* margin-bottom: 3%; */
+    font-weight: 370;
+}
+
+.content>h4 {
+    display: flex;
+    justify-content: center;
+}
+
+.content>img {
+    /* display: ; */
+    /* justify-content: center; */
+    width: 100%;
+    /* border-radius: 10px; */
+    left: 0;
+}
+
+.footer {
+    display: inline-block;
+}
+
+.pictures {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5%;
+    max-height: 10%;
+}
+
+.welcome {
+    /* padding: 0vh 5% 15vh 5%; */
+    /* align-items: center; */
+    /* justify-content: center;/ */
+
+    width: 100%;
+    aspect-ratio: 2559/589;
+    background-image: url("../src/assets/PaisleyFull2.jpg");
+    background-size: 100% 100%;
+/* background-position: top center; */
+background-repeat: no-repeat;
+    /* box-shadow: inset 0 -8px 8px -8px rgb(255, 10, 10); */
+}
+
+.welcome>h3 {
+    margin-top: 0;
+    padding-top: 1.5%;
+    /* padding-left: 1.5%; */
+    text-align: center;
+    color: #000000;
+    /* text-decoration:dashed; */
+    /* font-family: "Asimovian", sans-serif; */
+
+
+}
+
+.intro {
+    padding: 5vh 0% 5vh 0%;
+    align-items: center;
+    justify-content: center;
+    /* display: grid; */
+    /* height: 10vh; */
+    width: 100vw;;
+    box-shadow: 0 -4px 2px -2px rgb(92, 92, 92);
+    background-color: #ffffff;
+    border-style: solid;
+    border-width: 0px 0 0 0;
+}
+
+.line {
+    padding: 5vh 5% 15vh 5%;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 60% 40%;
+}
+
+.line2 {
+    padding-top: 2vh;
+    padding-bottom: 8vh;
+    margin-left: 2.5vw;;
+    background-color: #BC002D;
+    border-color: #000;
+    border-style: solid;
+    border-radius: 5px;
+    width: 95vw;
+    align-items: center;
+    justify-content: center;
+    display: grid;
+    grid-template-columns: 40% 60%;
+}
+
+.line>p {
+    margin: 0;
+    vertical-align: center;
+    text-align: left;
+    padding: 8%;
+}
+
+.line2>p {
+    margin: 0;
+    vertical-align: center;
+    text-align: left;
+    padding: 8%;
+}
+
+.line>img {
+    width: 80%;
+    height: auto;
+    display: block;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #575757;
+}
+
+
+.line2>img {
+    width: 80%;
+    height: auto;
+    display: block;
+    border-radius: 5px;
+    border-style: solid;
+    border-width: 2px;
+    margin: 12%;
+}
+
+/* .home>.content>img {
+    align-self: center;
+    width: 90%;
+    margin: 0 5% 0 5%;
+} */
+
+.textBox {
+    padding: 0 10% 0 10%;
+    font-size: medium;
+    text-align: center;
+}
+
+iFrame {
+    margin-left: 15%;
+    margin-right: 15%;
+    width: 70%;
+    border-radius: 4px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #000000;
+}
+
+.calendar {
+    margin: 10%;
+    margin-top: 5%;
+    font-family: "Roboto Slab", serif;
+
+}
+
+.month {
+    width: 100%;
+}
+
+.eventRow {
+    align-items: center;
+    gap: 2%;
+    width: 100%;
+    margin-left: 10%;
+    margin-right: 5%;
+    margin-bottom: 10px;
+    display: flex;
+}
+
+.date {
+    height: 50px;
+    width: 10%;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #BC002D;
+    border-radius: 10%;
+    color: white;
+    font-size: medium;
+    border-style: solid;
+    border-color: #000;
+    box-sizing: border-box;
+    padding: 1%;
+    top: 0;
+
+}
+
+.date>p {
+    margin: 0;
+}
+
+.eventBox {
+    background-color: rgb(255, 255, 255);
+    border: 3px solid #000000;
+    border-radius: 5px;
+    width: 60%;
+    padding: 2%;
+    padding-top: 0;
+    padding-bottom: 1%;
+    box-sizing: border-box;
+}
+
+.eventBox>h3 {
+    margin-top: 1%;
+    margin-bottom: 0;
+}
+
+.eventBox>h4 {
+    margin-top: 0;
+    margin-bottom: 0;
+    right: 0;
+}
+
+.eventBox>p {
+    margin-top: 1%;
+    margin-bottom: 1%;
+    font-size: small;
+    grid-column: span 2;
+}
+.clubBox {
+    background-color: rgb(255, 255, 255);
+    border: 3px solid #000000;
+    border-radius: 5px;
+    width: 90%;
+    padding: 2%;
+    padding-top: 0;
+    padding-bottom: 1%;
+    box-sizing: border-box;
+    margin-bottom: 5vh;
+}
+
+.clubBox>h3 {
+    margin-top: 1%;
+    margin-bottom: 0;
+}
+
+.clubBox>h4 {
+    margin-top: 0;
+    margin-bottom: 0;
+    right: 0;
+}
+
+.clubBox>p {
+    margin-top: 1%;
+    margin-bottom: 1%;
+    font-size: small;
+    grid-column: span 2;
+}
+
+.clubBox>img{
+    width: 100px;
+}
+
+.link {
+    text-decoration: none;
+    color: #BC002D;
+}
+
+.link:hover {
+    text-decoration: underline;
+}
+
+.mapLink {
+    /* font-style:oblique ; */
+    text-decoration: none;
+    /* color: aqua; */
+}
+
+.mapLink:hover {
+    text-decoration: underline;
+}
+
+.faq {
+    margin: 0 0 0 0;
+    width: 80%;
+    list-style-type: none;
+}
+
+.faq>.question {
+    font-weight: 400;
+}
+
+.faq>.answer {
+    font-weight: 300;
+}
+
+.footer {
+    padding-top: 1%;
+    /* width: calc(100% + 300% / 17); */
+    width: 100%;
+    height: 20vh;
+    position: relative;
+    /* left: calc(-300%/34); */
+    background-color: #BC002D;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    font-family: "Roboto Slab", serif;
+    font-weight: 100;
+}
+
+.footer a {
+    /* text-decoration: none; */
+    color: #ffffff;
+}
+
+.clubList{
+    background-color: #BC002D;
+    width: 90vw;
+    margin-left: 5vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.clubList>.club{
+    background-color: #ffffff;
+    width: 80%;
+    display: block;
+}
+
