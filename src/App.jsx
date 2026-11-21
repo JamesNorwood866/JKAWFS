@@ -6,13 +6,14 @@ import Main from './components/Main'
 import Footer from './components/Footer'
 import React from 'react'
 
+
 import './styles/styles.css'
 
 
 createRoot(document.getElementById('root')).render(
     <>
         <Header />
-        <Main />
+        <Main/>
         <Footer />
     </>
 )

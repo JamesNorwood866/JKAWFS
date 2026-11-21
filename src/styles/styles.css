@@ -1,3 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+    --color-karate: #BC002D;
+
+    --animate-slide-in: slide-in 0.5s ease-out both;
+
+    @keyframes slide-in {
+        from {
+            opacity: 0;
+            transform: translateY(-30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+}
+
+html {
+    /* scroll-snap-type: y proximity;
+    scroll-behavior: smooth; */
+}
+
 #root {
     background-color: #ffffff;
 }
@@ -6,8 +31,56 @@ body::-webkit-scrollbar {
     display: none;
 }
 
+
+
+/* Same height for every slide, image centered inside */
+.image-gallery-slide .image-gallery-image {
+  height: 500px;          /* pick the height you want */
+  width: 100%;
+  object-fit: contain;    /* keeps aspect ratio, no cropping */
+  object-position: center;
+  border: #000;
+  border-style: solid;
+  border-radius: 5px;
+  border-width: 2px;
+}
+
+.image-gallery-thumbnails {
+    background-color: #fff;
+    border-style: solid;
+    border-color: #000;
+    border-width: 2px;
+    border-radius: 5px;
+    margin-top: 8px;
+}
+/* Fixed frame for every thumbnail */
+.image-gallery-thumbnail {
+  width: 90px;
+  height: 70px;
+  /* background: #000;               letterbox color, match the slides */
+  /* display: flex; */
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image scaled to fit inside the frame, centered */
+.image-gallery-thumbnail .image-gallery-thumbnail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;            /* no cropping, keeps aspect ratio */
+  object-position: center;
+  
+}
+
+/* Optional: background behind the letterboxing */
+.image-gallery-slide {
+  background: #FFF;
+    border-radius: 5px;
+
+}
+
 body {
-    font-family: "Asimovian", sans-serif;
+    /* font-family: "Asimovian", sans-serif; */
     font-weight: 400;
     font-style: normal;
     /* margin: 0 7.5% 0 7.5%; */
@@ -16,12 +89,13 @@ body {
 }
 
 .header {
+    /* scroll-snap-align: start; */
     display: flex;
     align-items: center;
     background-color: #ffffff;
-    position: sticky;
-    top: 0;
-    height: 17.5vh;
+    /* position: sticky; */
+    /* top: 0; */
+    height: 15vh;
     font-size: 1rem;
 }
 
@@ -90,21 +164,23 @@ body {
 }
 
 .navigation {
+        scroll-snap-align: start;
+
     width: 100%;
-    height: 6vh;
+    height: 8.5vh;
     font-size: 1rem;
     display: flex;
     justify-content: center;
     align-items: center;
     position: sticky;
-    top: 17.5vh;
+    top: 0vh;
     background-color: #ffffff;
     box-shadow: 0 4px 2px -2px rgb(92, 92, 92);
     padding-bottom: 1vh;
 }
 
 .navigation>ul {
-    width: 80%;
+    width: 90%;
     height: 100%;
     list-style-type: none;
     margin: 0;
@@ -141,8 +217,21 @@ body {
 
 }
 
-li+li {
-    border-left: 2px solid #000000
+.navigation>ul li:nth-child(n+3):nth-child(-n+6) {
+    border-left: 2px solid #000000;
+}
+
+.navImage>img {
+    /* width: 100%;
+    height: 100%;
+    object-fit: cover; */
+
+    opacity: 0;
+    transition: opacity 0.4s ease-in-out;
+}
+
+.navImage>img.visible {
+    opacity: 1;
 }
 
 
@@ -220,8 +309,8 @@ li+li {
     aspect-ratio: 2559/589;
     background-image: url("../src/assets/PaisleyFull2.jpg");
     background-size: 100% 100%;
-/* background-position: top center; */
-background-repeat: no-repeat;
+    /* background-position: top center; */
+    background-repeat: no-repeat;
     /* box-shadow: inset 0 -8px 8px -8px rgb(255, 10, 10); */
 }
 
@@ -243,7 +332,8 @@ background-repeat: no-repeat;
     justify-content: center;
     /* display: grid; */
     /* height: 10vh; */
-    width: 100vw;;
+    width: 100vw;
+    ;
     box-shadow: 0 -4px 2px -2px rgb(92, 92, 92);
     background-color: #ffffff;
     border-style: solid;
@@ -261,7 +351,8 @@ background-repeat: no-repeat;
 .line2 {
     padding-top: 2vh;
     padding-bottom: 8vh;
-    margin-left: 2.5vw;;
+    margin-left: 2.5vw;
+    ;
     background-color: #BC002D;
     border-color: #000;
     border-style: solid;
@@ -401,6 +492,7 @@ iFrame {
     font-size: small;
     grid-column: span 2;
 }
+
 .clubBox {
     background-color: rgb(255, 255, 255);
     border: 3px solid #000000;
@@ -431,7 +523,7 @@ iFrame {
     grid-column: span 2;
 }
 
-.clubBox>img{
+.clubBox>img {
     width: 100px;
 }
 
@@ -470,6 +562,7 @@ iFrame {
 
 .footer {
     padding-top: 1%;
+
     /* width: calc(100% + 300% / 17); */
     width: 100%;
     height: 20vh;
@@ -481,6 +574,7 @@ iFrame {
     color: white;
     font-family: "Roboto Slab", serif;
     font-weight: 100;
+
 }
 
 .footer a {
@@ -488,7 +582,7 @@ iFrame {
     color: #ffffff;
 }
 
-.clubList{
+.clubList {
     background-color: #BC002D;
     width: 90vw;
     margin-left: 5vw;
@@ -498,9 +592,8 @@ iFrame {
     align-items: center;
 }
 
-.clubList>.club{
+.clubList>.club {
     background-color: #ffffff;
     width: 80%;
     display: block;
 }
-

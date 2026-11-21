@@ -1,83 +1,52 @@
-// import events from "../../assets/dates.js"
 import React from "react";
+import Event from "../Event.jsx";
 import { getUpcomingEvents } from "../../api/calendar";
 
 export default function Calendar() {
-
     const [events, setEvents] = React.useState([]);
 
-    console.log(events)
-
     React.useEffect(() => {
-
-        getUpcomingEvents()
-            .then(data => {
-                setEvents(data);
-            });
-
+        getUpcomingEvents().then(data => {
+            setEvents(data);
+        });
     }, []);
 
-    const eventsList = events.map(event => (
-        [event.start.date || event.start.dateTime.substring(2, 4), event.start.date || event.start.dateTime.substring(5, 7),
-        <div className="eventRow">
+    // Both date (all-day) and dateTime start with "YYYY-MM-DD"
+    const eventsList = events.map(event => {
+        const start = event.start.date || event.start.dateTime;
+        return {
+            year: start.substring(0, 4),
+            month: start.substring(5, 7),
+            element: <Event key={event.id} eventInfo={event} />,
+        };
+    });
 
-            <div className="date">
-                <p>
-                    {event.start.date || (new Date(event.start.dateTime.substring(0, 10))).toLocaleString('en-us', {  weekday: 'short' })} {event.start.date || event.start.dateTime.substring(8, 10)}
-                </p>
-
-            </div>
-            <div key={event.id} className="eventBox">
-                
-                <h3>
-                    {event.summary}
-                </h3>
-                <h4>
-                    {event.start.date || event.start.dateTime.substring(11, 16)} - {event.start.date || event.end.dateTime.substring(11, 16)}
-                </h4>
-                
-                <p>
-                    {event.description}
-                <br/>
-
-                </p>
-                <p>
-
-                    {event.location && <a className="mapLink" target="_blank" rel="noopener noreferrer" href={"https://www.google.com/maps/search/?api=1&query=" + event.location.replace(", ", "&").replace(" ", "+")}>{event.location}</a>}
-<br/>
-                
-                <a className="link" target="_blank" rel="noopener noreferrer" href={event.htmlLink}>Open Google Calendar</a>
-                </p>
-
-            </div>
-        </div>
-        ]
-    ))
-
-    const date = new Date();
+    const today = new Date();
     const dateBoxes = Array.from({ length: 12 }, (_, i) => {
-        const d = new Date(date);
-        d.setMonth(d.getMonth() + i);
+        // Day 1 avoids month overflow (e.g. Jan 31 + 1 month -> Mar 3)
+        const d = new Date(today.getFullYear(), today.getMonth() + i, 1);
+
+        const monthEvents = eventsList.filter(
+            event =>
+                event.month === String(d.getMonth() + 1).padStart(2, "0") &&
+                event.year === String(d.getFullYear())
+        );
 
         return (
-            <>
-                <h2 key={i} style={{textDecoration:"underline"}}>
-                    {d.toLocaleString("default", { month: "long" })} - {d.toLocaleString("default", { year: "numeric" })}
+            <div key={i} className="bg-slate-200 my-4 px-8 py-4 rounded">
+                <h2 className="font-bold underline text-xl">
+                    {d.toLocaleString("default", { month: "long" })} - {d.getFullYear()}
                 </h2>
                 <div className="month">
-                    {console.log(d.getYear())}
-                    {eventsList.filter(event => event[1] === String(d.getMonth() + 1).padStart(2, "0") && event[0] === String(d.getYear()).substring(1, 3)).map((event, index) => (
-                        <>{event[2]} </>
-                    ))}
+                    {monthEvents.length > 0
+                        ? monthEvents.map((event, index) => (
+                            <React.Fragment key={index}>{event.element} </React.Fragment>
+                        ))
+                        : <p className="text-karate">No events this month</p>}
                 </div>
-            </>
-
+            </div>
         );
     });
 
-    return (
-        <section className="calendar">
-            {dateBoxes}
-        </section>
-    )
+    return <section className="calendar">{dateBoxes}</section>;
 }
