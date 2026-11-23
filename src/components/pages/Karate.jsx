@@ -4,12 +4,12 @@ export default function Karate() {
 
     return (
         <>
-            <div className="mt-8 mb-8 max-w-4xl flex flex-col justify-center mx-auto pb-1 border-b-4 border-karate">
+            {/* <div className="mt-8 mb-8 max-w-4xl flex flex-col justify-center mx-auto pb-1 border-b-4 border-karate">
                 <p className="text-center">Here is a guide to everything you need to know about Shotokan Karate. From starting your first class, vids and links</p>
                 <br />
-            </div>
+            </div> */}
             <div className="my-16 max-w-6xl flex flex-col justify-center mx-auto bg-slate-100 p-4 rounded-xs">
-                <h1 className="p-4 text-4xl">Shotokan Karate</h1>
+                <h1 className="p-4 text-4xl">Your First Class</h1>
                 <div className=" m-4 ">
 
                     <p>If you're thinking about joining karate then please read through our quick guide to learn everything you'll need to know. If you have any questions don't hesitate to get in touch and ask!</p>
@@ -41,7 +41,7 @@ export default function Karate() {
                             <li className="pt-2">Each class will start with a stretch and warmup</li>
                             <li className="pt-2">It can be quite strenuous, so expect a full body workout!</li>
                             <li className="pt-2">If at any time you feel unwell or need to rest, please take a break, step off, and get some water</li>
-                            <li className="pt-2">Before you start please make the instructor aware of any inguries you have</li>
+                            <li className="pt-2">Before you start please make the instructor aware of any injuries you have</li>
                         </ul>
                         <br />
 
@@ -52,12 +52,14 @@ export default function Karate() {
             <div className="my-16 max-w-6xl flex flex-col justify-center mx-auto bg-slate-100 p-4 rounded-xs">
                 <h1 className="p-4 text-4xl">The JKA</h1>
                 <div className=" m-4 ">
+                    <div className="mx-12 pl-12 pr-12 border-l-4 border-karate ">
 
-                    <p>We are part of the jka</p>
-
-                    <div className="mt-10 mx-12 pl-12 pr-12 border-l-4 border-karate ">
-                        <p>info and stuff about the JKA</p>
-
+                        <ul className="px-8 list-disc border-l-2">
+                            <li>The Japan Karate Association was founded in 1949 by several senior students of Sensei Gichin Funakoshi, the founder of Shotokan Karate</li>
+                            <li className="pt-2">The JKA is the largest karate organisation in the world, with members in over 100 different countries</li>
+                            <li className="pt-2">By joinging the JKA you are entitled to train at any international course</li>
+                            <li className="pt-2">For more information about the JKA </li>
+                        </ul>
                     </div>
                 </div>
             </div>
@@ -71,24 +73,15 @@ export default function Karate() {
                     <div className="mt-10 mx-12 pl-12 pr-12 border-l-4 border-karate ">
                         <p className="text-2xl underline">Training</p>
                         <ul className="px-8 list-disc border-l-2 mt-4">
-                            <li>Belt Order</li>
+                            <li>Kyu Grading Syllabus</li>
+                            <li className="pt-2">Dan Grading Syllabus</li>
                             <li className="pt-2">Kata List</li>
-                            <li className="pt-2">Grading Syllabus</li>
+                            <li className="pt-2">Terminology</li>
                         </ul>
                         <br />
 
                     </div>
 
-                    <div className="mt-10 mx-12 pl-12 pr-12 border-l-4 border-karate ">
-                        <p className="text-2xl underline">Training</p>
-                        <ul className="px-8 list-disc border-l-2 mt-4">
-                            <li>JKA</li>
-                            <li className="pt-2"></li>
-                            <li className="pt-2"></li>
-                        </ul>
-                        <br />
-
-                    </div>
                 </div>
             </div>
 

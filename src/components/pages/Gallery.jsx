@@ -29,22 +29,29 @@ export default function Gallery() {
 
   return (
     <>
-      <div className="w-2/3 mx-auto mt-8 mb-8">
+      <section className="gallery">
 
-        <div className="my-4 text-sm">
-          <h3 className="text-4xl mb-4">Event Photos</h3>
-          <p className="pt-2">
-            Enjoy all of the latest photos from the latest JKAWFS events, courses, competitions and gradings!
-          </p>
-          <p className="pt-2">
-            If you have any photos you would like to see on here, please feel free to send them to photo.submit@jkawfs.co.uk
-          </p>
+        <div className="w-2/3 mx-auto mt-8 mb-8">
 
+          <div className="my-4 text-sm">
+            <h3 className="text-4xl mb-4">Event Photos</h3>
+            <p className="pt-2">
+              Enjoy all of the latest photos from the latest JKAWFS events, courses, competitions and gradings!
+            </p>
+            <p className="pt-2">
+              If you have any photos you would like to see on here, please feel free to send them to photo.submit@jkawfs.co.uk
+            </p>
+
+          </div>
+          <div className="mt-4 py-4 px-32 flex flex-col gap-4 w-full items-center bg-white rounded">
+            {galleryList}
+          </div>
         </div>
-        <div className="px-8 mt-4">
-          {galleryList}
-        </div>
-      </div>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
+      </section>
     </>
   );
 }

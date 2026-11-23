@@ -16,7 +16,7 @@ export default function JoinUs() {
 
 
     return (
-        <section className="p-2 ">
+        <section className="p-2 joinUs">
             <div className="mt-4 max-w-4xl flex flex-col justify-center mx-auto">
                 <h1 className="p-4 text-4xl">About Our Clubs</h1>
                 <p className="pl-4 pr-4">Our classes are open to all ages and skills levels.</p>

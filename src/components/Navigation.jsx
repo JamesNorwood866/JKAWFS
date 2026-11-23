@@ -33,6 +33,7 @@ export default function Navigation(props) {
             style={{
                 ...(props.currentPage === page && highlighted),
             }}
+            className=' text-xl'
         >{page}
         </li>
     ))
@@ -42,13 +43,20 @@ export default function Navigation(props) {
             <section className="z-10 navigation">
                 <ul>
                     <li className='navImage'>
-                        <img alt="logo" className={scrolled ? 'visible pt-2' : ''} src="../src/assets/JKAWF_Scotland_Logo.jpg"/>
+                        <img alt="logo" className={scrolled ? 'visible pt-2' : 'cursor-auto'} src={"../src/assets/JKAWF_Scotland_Logo.jpg"} onClick={scrolled ? () => { props.changePage("Home") } : () => {}} />
                     </li>
 
                     {navList}
 
                     <li className='navImage'>
-                        <img alt="logo" className={scrolled ? 'visible pt-2' : ''} src="../src/assets/jkaLogo.png"/>
+                        <a href="https://www.jka.or.jp/en/" target="_blank" rel="noopener noreferrer" 
+                        >
+                            <img
+                                alt="Japan Karate Association logo"
+                                className={scrolled ? 'visible pt-2' : 'cursor-auto'}
+                                src={"../src/assets/jkaLogo.png"}
+                            />
+                        </a>
                     </li>
                 </ul>
             </section>

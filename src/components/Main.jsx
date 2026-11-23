@@ -14,6 +14,12 @@ export default function Main() {
 
     function changePage(newPage) {
         setPage(newPage)
+
+        //reset scroll height
+        if (window.scrollY >= window.outerHeight*0.15) {
+            window.scrollTo(0, window.outerHeight*0.15);
+        }
+
     }
 
     return (
