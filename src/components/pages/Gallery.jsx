@@ -31,7 +31,7 @@ export default function Gallery() {
     <>
       <section className="gallery">
 
-        <div className="w-2/3 mx-auto mt-8 mb-8">
+        <div className="md:w-2/3 mx-2 md:mx-auto mt-8 mb-8">
 
           <div className="my-4 text-sm">
             <h3 className="text-4xl mb-4">Event Photos</h3>
@@ -43,10 +43,14 @@ export default function Gallery() {
             </p>
 
           </div>
-          <div className="mt-4 py-4 px-32 flex flex-col gap-4 w-full items-center bg-white rounded">
+          <div className="mt-4 py-4 md:px-32 flex flex-col gap-4 w-full items-center bg-white rounded">
             {galleryList}
           </div>
         </div>
+        <br/>
+        <br/>
+        <br/>
+        <br/>
         <br/>
         <br/>
         <br/>

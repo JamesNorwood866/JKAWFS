@@ -17,13 +17,13 @@ export default function JoinUs() {
 
     return (
         <section className="p-2 joinUs">
-            <div className="mt-4 max-w-4xl flex flex-col justify-center mx-auto">
-                <h1 className="p-4 text-4xl">About Our Clubs</h1>
-                <p className="pl-4 pr-4">Our classes are open to all ages and skills levels.</p>
-                <p className="pl-4 pr-4">Whether you've never trained before or are coming back after a break you're more than welcome at any of our clubs.</p>
-                <p className="pl-4 pr-4">Please feel free to get in touch with any of our instructors with any enquiries.</p>
+            <div className="mt-4 md:max-w-4xl flex flex-col md:justify-center md:mx-auto">
+                <h1 className="md:p-4 text-4xl">About Our Clubs</h1>
+                <p className="md:px-4">Our classes are open to all ages and skills levels.</p>
+                <p className="md:px-4">Whether you've never trained before or are coming back after a break you're more than welcome at any of our clubs.</p>
+                <p className="md:px-4">Please feel free to get in touch with any of our instructors with any enquiries.</p>
                 <br />
-                <p className="pl-4 pr-4">We have branches all across Scotland, find your nearest club below!</p>
+                <p className="md:px-4">We have branches all across Scotland, find your nearest club below!</p>
                 {clubSections}
             </div>
         </section>

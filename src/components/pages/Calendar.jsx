@@ -33,7 +33,7 @@ export default function Calendar() {
         );
 
         return (
-            <div key={i} className="bg-slate-200 my-4 px-8 py-4 rounded">
+            <div key={i} className="bg-slate-200 my-4 px-2 md:px-8 py-4 rounded">
                 <h2 className="font-bold underline text-xl">
                     {d.toLocaleString("default", { month: "long" })} - {d.getFullYear()}
                 </h2>
@@ -48,5 +48,5 @@ export default function Calendar() {
         );
     });
 
-    return <section className="calendar">{dateBoxes}</section>;
+    return <section className="mx-2 md:calendar">{dateBoxes}</section>;
 }

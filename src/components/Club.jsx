@@ -11,7 +11,7 @@ export default function Club(props) {
 
     return (
         <>
-            <div className="p-2  relative w-2/3">
+            <div className="p-2  relative md:w-2/3">
 
                 {/* Heading bar sits above the details so nothing can draw over it */}
                 <div className="relative z-9 bg-white p-3 flex items-center justify-between border-2 border-black mb-2 rounded">

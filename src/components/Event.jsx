@@ -5,15 +5,15 @@ import { EnvelopeIcon, MapPinIcon, UserCircleIcon } from '@heroicons/react/24/ou
 export default function Event(props) {
 
     return (
-        <div className="flex flex-row mx-auto px-6 pt-4">
+        <div className="md:flex md:flex-row mx-auto md:px-6 pt-4">
 
-            <div className="w-3/20">
-                <p className="bg-karate text-xl text-bold text-center text-white rounded p-2 border-2 border-black">
+            <div className="md:w-3/20">
+                <p className="bg-karate text-xl text-bold text-center text-white rounded-t md:rounded p-2 border-2 border-black">
                     {props.eventInfo.start.date || (new Date(props.eventInfo.start.dateTime.substring(0, 10))).toLocaleString('en-us', { weekday: 'short' })} {props.eventInfo.start.date || props.eventInfo.start.dateTime.substring(8, 10)}
                 </p>
 
             </div>
-            <div key={props.eventInfo.id} className="mx-4 bg-white rounded p-4 pt-2 border-2 w-17/20">
+            <div key={props.eventInfo.id} className="md:mx-4 bg-white rounded-b md:rounded p-4 pt-2 border-l-2 border-r-2 border-b-2 md:border-2 md:w-17/20">
 
                 <h3 className="font-bold text-xl">
                     {props.eventInfo.summary}
