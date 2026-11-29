@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react';
+import JKAWFSLogo from '../assets/JKAWF_Scotland_Logo.jpg';
+import JKALogo from '../assets/jkaLogo.png';
 
 export default function Navigation(props) {
     const [scrolled, setScrolled] = useState(false);
@@ -38,7 +40,7 @@ export default function Navigation(props) {
             <div className="mobileBar">
                 <img
                     alt="logo"
-                    src="../src/assets/JKAWF_Scotland_Logo.jpg"
+                    src={JKAWFSLogo}
                     onClick={() => handleSelect('Home')}
                 />
                 <button
@@ -59,7 +61,7 @@ export default function Navigation(props) {
                     <img
                         alt="logo"
                         className={scrolled ? 'visible pt-2' : 'cursor-auto'}
-                        src="../src/assets/JKAWF_Scotland_Logo.jpg"
+                        src={JKAWFSLogo}
                         onClick={scrolled ? () => props.changePage('Home') : () => {}}
                     />
                 </li>
@@ -71,7 +73,7 @@ export default function Navigation(props) {
                         <img
                             alt="Japan Karate Association logo"
                             className={scrolled ? 'visible pt-2' : 'cursor-auto'}
-                            src="../src/assets/jkaLogo.png"
+                            src={JKALogo}
                         />
                     </a>
                 </li>

@@ -1,3 +1,4 @@
+import JKAWFSLogo from '../assets/JKAWF_Scotland_Logo.jpg';
 
 export default function Header() {
     return (
@@ -5,7 +6,7 @@ export default function Header() {
             <section className="z-10 header ">
 
                 <div className="headerLogo">
-                    <img alt="logo" src="../src/assets/JKAWF_Scotland_Logo.jpg" className="logo"/>
+                    <img alt="logo" src={JKAWFSLogo}/>
                 </div>
 
             </section>
