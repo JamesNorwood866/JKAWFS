@@ -19,7 +19,7 @@ export default function Instructor(props) {
                         <img
                             className="bg-black w-full"
                             alt={props.instructorInfo.name}
-                            src={new URL(`../assets/instructorPhotos/${props.instructorInfo.photo}`, import.meta.url).href}
+                            src={new URL(`../assets/InstructorPhotos/${props.instructorInfo.photo}`, import.meta.url).href}
                         />
                     </div>
                 </div>
